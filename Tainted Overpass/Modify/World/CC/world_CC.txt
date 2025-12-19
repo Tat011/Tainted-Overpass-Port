@@ -1,0 +1,25 @@
+[MERGE]
+ROOMS
+GATE_CC_TO : CC_O03, DISCONNECTED : GATE
+CC_C11 : CC_B12, CC_B11, CC_A07, CC_O01 : SWARMROOM
+CC_O01 : CC_C11, CC_O02
+CC_O02 : CC_O01, CC_O03
+CC_O03 : CC_O02, GATE_CC_TO
+END ROOMS
+CREATURES
+CC_O01 : 2-BigSpider
+CC_O02 : 2-Mouse, 3-Mouse, 4-EggBug, 5-BigSpider
+
+(Red)CC_O02 : 7-SpitterSpider
+
+(Red)CC_C11 : 5-Caramel
+(Artificer)CC_C11 : 5-SpitterSpider
+(Spear)CC_C11 : 5-SpitterSpider
+(Saint)CC_C11 : 5-Strawberry
+(Inv)CC_C11 : 5-Red
+
+(Spear,Artificer,Red)LINEAGE : CC_C11 : 4 : BigSpider-0.2, SpitterSpider-0.2, NONE-0.2, Cyan-0
+(X-Yellow,Rivulet,Red,Artificer,Spear,Saint,Inv)LINEAGE : CC_C11 : 4 : Blue-0.2, White-0.2, NONE-0.2, Red-0
+(Inv)LINEAGE : CC_C11 : 4 : SpitterSpider-0
+END CREATURES
+[ENDMERGE]

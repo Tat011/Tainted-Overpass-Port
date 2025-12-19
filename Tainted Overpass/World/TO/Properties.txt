@@ -1,0 +1,64 @@
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+
+corruptionEyeColor: 0.1,0.435,0.1
+corruptionEffectColor: 0.1,0.435,0.1
+rotEyeColor: BrotherLongLegs-1C1C6F,DaddyLongLegs-121265,TerrorLongLegs-08085b
+rotEffectColor: BrotherLongLegs-1C1C6F,DaddyLongLegs-121265,TerrorLongLegs-08085b
+
+overseersSpawnChance: 1
+overseersMin: 2
+overseersMax: 3
+
+Subregion: Tainted Overpass
+Subregion: Abandoned Sanctuary
+Subregion: The Leg (Recording Medium)
+
+playerGuideOverseerSpawnChance: 0.5
+
+Room Setting Templates: General
+Room_Attr: TO_A01: BigSpider-2,
+Room_Attr: TO_A03: BigSpider-4,
+Room_Attr: TO_A04: TrapperLizard-3,
+Room_Attr: TO_A05: BigSpider-4,
+Room_Attr: TO_A06: BrotherLongLegs-1,Overseer-3,TrapperLizard-3,
+Room_Attr: TO_A07: BigSpider-3,
+Room_Attr: TO_A08: BigSpider-3,
+Room_Attr: TO_A09: BigSpider-3,TrapperLizard-3,
+Room_Attr: TO_A10: TrapperLizard-3,
+Room_Attr: TO_A11: BigSpider-3,
+Room_Attr: TO_A12: BigSpider-3,SpitterSpider-3,
+Room_Attr: TO_B01: BrotherLongLegs-4,TrapperLizard-3,
+Room_Attr: TO_B02: BrotherLongLegs-1,TrapperLizard-3,
+Room_Attr: TO_B03: BrotherLongLegs-1,TrapperLizard-3,
+Room_Attr: TO_B04: BrotherLongLegs-4,TrapperLizard-2,
+Room_Attr: TO_B05: Overseer-4,TrapperLizard-3,
+Room_Attr: TO_B06: BrotherLongLegs-1,TrapperLizard-3,
+Room_Attr: TO_B07: Overseer-3,TrapperLizard-3,
+Room_Attr: TO_B08: BrotherLongLegs-4,TrapperLizard-2,
+Room_Attr: TO_B09: BrotherLongLegs-1,TrapperLizard-2,
+Room_Attr: TO_C01: Overseer-3,BigSpider-3,TrapperLizard-3,
+Room_Attr: TO_C02: BlackLizard-3,Overseer-4,BigSpider-4,SpitterSpider-2,TrapperLizard-3,
+Room_Attr: TO_C03: BlackLizard-3,BigSpider-4,
+Room_Attr: TO_C04: BlackLizard-3,BigSpider-4,
+Room_Attr: TO_C05: BlackLizard-3,BigSpider-4,
+Room_Attr: TO_C06: BlackLizard-3,BigSpider-4,
+Room_Attr: TO_C07: BlackLizard-3,Salamander-2,BigSpider-4,
+Room_Attr: TO_C08: BlackLizard-3,Salamander-2,BigSpider-4,
+Room_Attr: TO_C09: BlackLizard-3,Salamander-2,BigSpider-4,SpitterSpider-2,TrapperLizard-3,
+Room_Attr: TO_C10: BlackLizard-3,Salamander-3,RedCentipede-1,BigSpider-4,
+Room_Attr: TO_C11: BlackLizard-3,Salamander-2,BigSpider-4,
+Room_Attr: TO_C12: BlackLizard-3,BigSpider-4,
+Room_Attr: TO_C13: BlackLizard-3,Salamander-2,BigSpider-4,SpitterSpider-2,TrapperLizard-3,
+Room_Attr: TO_C14: BlackLizard-3,Salamander-2,RedCentipede-1,BigSpider-4,SpitterSpider-3,
+Room_Attr: TO_C15: BlackLizard-3,Salamander-2,RedCentipede-3,BigSpider-4,SpitterSpider-2,
+Room_Attr: TO_C16: BlackLizard-3,Salamander-2,RedCentipede-3,
+Room_Attr: TO_C17: Salamander-3,RedCentipede-3,
+Room_Attr: TO_C18: BlackLizard-2,Salamander-3,RedCentipede-3,
+Room_Attr: TO_C19: Salamander-3,RedCentipede-3,BigSpider-4,
+Room_Attr: TO_C20: BlackLizard-2,BigSpider-4,SpitterSpider-4,
+Room_Attr: TO_C21: BigSpider-3,SpitterSpider-3,
+Room_Attr: TO_C22: SpitterSpider-3,
+Room_Attr: TO_S02: TrapperLizard-2,

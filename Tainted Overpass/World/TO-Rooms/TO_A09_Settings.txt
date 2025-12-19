@@ -1,0 +1,9 @@
+Template: NONE
+Clouds: 0.8657004
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Fog-0.3091787-20-20, BkgOnlyLightning-0.5024155-32.84442-74.08888, ExtraLoudThunder-0.2009659-266.0889-19.33333, Flies-0.3091786-283.8667-81.2, 
+PlacedObjects: LightSource><91.42456><393.4185><1~White~0~100~50~86.60254~1~0, LightSource><230.9923><118.3819><1~White~0~100~50~86.60254~1~0, LanternOnStick><713.5643><186.9364><16.35565~-88.44446, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><675.4069><545.7535><0.2910621><1.111305, SPOT><AM_WIN-HowlingWnd.ogg><727.3724><405.1949><0.3396142><1><460.5281><329.7282><-139.1776><25.80023><0><0.1, 
+FadePalette: 10, 0.9120772

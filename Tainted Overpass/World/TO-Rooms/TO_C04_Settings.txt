@@ -1,0 +1,9 @@
+Template: NONE
+Clouds: 0.8038642
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.3091789-20-20, ExtraLoudThunder-0.6570048-20.75555-80.4889, TinyDragonFly-0.2086955-271.0667-19.33334, FireFlies-0.2473433-270.3555-77.64445, 
+PlacedObjects: CosmeticSlimeMold><1066.604><1361.613><-28.44446~53.77777, SlimeMold><1018.245><1347.17><0~0~2~3, SlimeMold><1053.296><1356.494><0~0~2~3, DangleFruit><868.2767><2036.006><0~0~2~3, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><188.4493><19.93914><0.3454106><0.9582615, SPOT><AM_WIN-HowlingWnd.ogg><719.6439><401.4457><0.5309183><0.944347><93.55499><2228.201><402.6891><-215.2664><0><0.2391304, 
+FadePalette: 10, 0.9043476, 0.9043476, 0.9043478

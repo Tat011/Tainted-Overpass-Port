@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.206137
+RumbleIntensity: 0.8454105
+Clouds: 1
+RandomItemDensity: 0.2061366
+Palette: 9
+EffectColorA: 7
+EffectColorB: 6
+PlacedObjects: CosmeticSlimeMold><483.0015><432.8553><10.67181~94.30829, CosmeticSlimeMold2><490.8347><83.29224><-3.557373~43.08334, CosmeticSlimeMold><772.4291><239.009><-3.557312~51.62085, 
+AmbientSounds: OMNI><SO_IND-WeirdVent.ogg><740.2302><340.0996><0.3685349><0.95824, 
+FadePalette: 10, 0.9434558

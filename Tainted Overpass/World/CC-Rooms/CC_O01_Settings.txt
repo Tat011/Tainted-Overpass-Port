@@ -1,0 +1,6 @@
+CeilingDrips: 0.2989356
+Palette: 6
+EffectColorB: 5
+PlacedObjects: KarmaFlower><657.1987><441.5477><113.1219~-427.5864~5~7, LightSource><630.824><364.9854><1~EffectColor1~0~100~-56.00726~214.6651~0~0, LightSource><557.7126><613.0476><1~EffectColor1~0~100~50~86.60254~1~0, LightSource><388.0098><642.3348><1~Environment~0~100~50~86.60254~1~0, LightSource><126.643><582.0613><1~EffectColor1~0~100~50~86.60254~1~0, 
+AmbientSounds: OMNI><AM_DP-NoisyFilter.ogg><534.6464><300.6429><0.8608021><0.5684857, 
+FadePalette: 8, 0.3170627

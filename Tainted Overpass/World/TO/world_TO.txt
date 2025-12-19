@@ -1,0 +1,162 @@
+ROOMS
+GATE_CC_TO : DISCONNECTED, TO_A01 : GATE
+GATE_TO_SS : TO_B09, DISCONNECTED : GATE
+GATE_TO_SH : DISCONNECTED, TO_C24, DISCONNECTED : GATE
+TO_A01 : GATE_CC_TO, TO_A02
+TO_A02 : TO_S01, TO_A03, TO_A01, TO_A05
+TO_A03 : TO_A04, TO_A02
+TO_S01 : TO_A02 : SHELTER
+TO_A04 : TO_A06, TO_A03 : SWARMROOM
+TO_A05 : TO_A02, TO_A07
+TO_A06 : TO_A04, TO_B01
+TO_A07 : TO_A05, TO_A08, TO_A11
+TO_A11 : TO_A07, TO_A12 : SWARMROOM
+TO_A12 : TO_A11, TO_S05, TO_C21
+TO_S05 : TO_A12 : SHELTER
+TO_C21 : TO_A12, TO_C20
+TO_A08 : TO_A09, TO_A07
+TO_A09 : TO_A08, TO_A10
+TO_A10 : TO_A09, TO_B05
+TO_C20 : TO_C22, TO_C14, TO_C21 : PERF_HEAVY
+TO_C22 : TO_C20
+TO_C14 : TO_C13, TO_C20, TO_C15
+TO_C13 : TO_C02, TO_C14
+TO_C02 : TO_B05, TO_S03, TO_C13, TO_C09
+TO_S03 : TO_C02 : SHELTER
+TO_B05 : TO_B03, TO_A10, TO_C02
+TO_B03 : TO_B02, TO_B05
+TO_B02 : TO_B01, TO_B04, TO_B03
+TO_B04 : TO_B01, TO_B02
+TO_B01 : TO_B08, TO_B06, TO_A06, TO_B02, TO_B04
+TO_B08 : TO_B09, TO_S02, TO_B01
+TO_B09 : GATE_TO_SS, TO_B08
+TO_S02 : TO_B08 : SHELTER
+TO_B06 : TO_B07, TO_B01
+TO_B07 : TO_B06, TO_C01
+TO_C01 : TO_B07, TO_C03
+TO_C03 : TO_C04, TO_C01
+TO_C09 : TO_C08, TO_C02
+TO_C15 : TO_C16, TO_C14
+TO_C16 : TO_C15, TO_C17
+TO_C17 : TO_C18, TO_C16
+TO_C18 : TO_C19, TO_C17
+TO_C19 : TO_C10, TO_C18
+TO_C10 : TO_C11, TO_C08, TO_C19
+TO_C11 : TO_C06, TO_C12, TO_C10
+TO_C04 : TO_C05, TO_C03, TO_C06
+TO_C05 : TO_C04 : SWARMROOM
+TO_C06 : TO_C23, TO_C04, TO_S04, TO_C07, TO_C11
+TO_C23 : TO_C06 : SCAVTRADER
+TO_S04 : TO_C06 : SHELTER
+TO_C08 : TO_C07, TO_C10, TO_C09
+TO_C07 : TO_C06, TO_C08
+TO_C12 : TO_C11, TO_C24
+TO_C24 : TO_C12, GATE_TO_SH
+END ROOMS
+
+CREATURES
+//all
+TO_A01 : 2-BigSpider
+TO_A04 : 2-BigSpider
+TO_A12 : 3-BigSpider
+TO_S05 : 1-Mouse, 2-Mouse
+TO_A10 : 2-BlueLizard
+TO_C13 : 2-BigSpider, 3-BigSpider
+TO_B03 : 2-White
+TO_C16 : 2-TentaclePlant, 3-Leech-20
+TO_C19 : 2-BigSpider, 3-BigSpider, 4-BigSpider, 5-Salamander
+TO_C05 : 1-Mouse, 2-Mouse
+TO_C07 : 2-BigSpider, 3-Spider-15, 4-Mouse, 5-Mouse
+
+//White
+(White)TO_A02 : 5-White, 4-Mouse, 6-Mouse
+(White)OFFSCREEN : 0-Vulture-3, 0-Scavenger-6
+(White)TO_A03 : 2-Mouse, 7-Mouse, 3-BigSpider, 4-BigSpider, 5-BigSpider, 11-BigSpider, 9-Spider-9, 10-Spider-10
+(White)TO_A05 : 2-Mouse, 3-BigSpider, 4-Spider-11, 5-BigSpider
+(White)TO_A07 : 3-White, 4-Blue
+(White)TO_A11 : 2-BigSpider, 3-BigSpider
+(White)TO_C21 : 2-BigSpider, 3-BigSpider, 4-Spider-15, 5-Spider-15
+(White)TO_A08 : 2-Spider-10, 3-Spider-10, 4-Spider-10, 5-Spider-10, 6-Spider-10, 7-White
+(White)TO_A09 : 2-White, 3-BigSpider
+(White)TO_C20 : 3-BigSpider, 4-Mouse, 5-BigSpider, 7-BigSpider, 8-SpitterSpider, 10-BigSpider, 12-BigSpider, 13-Spider-11, 14-Mouse, 15-Spider-10, 17-BigSpider, 18-BigSpider, 19-Spider-12, 21-TentaclePlant, 22-BigSpider, 23-BigSpider, 24-Mouse, 25-BigSpider
+(White)TO_C14 : 3-Black, 4-Black, 5-BigSpider, 6-BigSpider, 7-BigSpider, 8-Black
+(White)TO_B05 : 3-BlueLizard, 4-BlueLizard, 5-Centipede, 6-Small Centipede, 7-White, 8-White
+(White)TO_B04 : 2-BroLongLegs
+(White)TO_B01 : 5-White, 6-Mouse, 7-BroLongLegs, 8-BroLongLegs, 9-White, 10-Centipede, 11-BlueLizard, 12-Centipede, 13-Mouse, 14-Mouse, 15-Centipede, 16-White, 17-Blue, 18-Small Centipede-2, 19-TubeWorm, 20-Small Centipede, 21-Dropbug
+(White)TO_B08 : 3-BroLongLegs, 4-BroLongLegs
+(White)TO_B06 : 2-Overgrown Centipede, 3-Small Centipede, 4-Centipede, 5-Small Centipede, 6-Centipede
+(White)TO_B07 : 2-Centipede, 3-Centipede, 4-BlueLizard, 5-BlueLizard, 6-Mouse, 7-Mouse, 8-Mouse
+(White)TO_C03 : 2-Mouse, 3-Mouse, 4-BigSpider, 5-Spider-17, 6-Mouse, 7-Small Centipede
+(White)TO_C09 : 2-BigSpider, 3-Black, 4-Spider-14, 5-Spider-10, 6-Black, 7-Centipede, 8-Small Centipede
+(White)TO_C15 : 2-Black, 3-BigSpider, 4-BigSpider, 5-BigSpider, 6-Black, 7-Black
+(White)TO_C17 : 2-Centipede, 3-Overgrown Centipede, 4-Small Centipede, 5-Spider-12, 6-TentaclePlant, 7-TentaclePlant
+(White)TO_C18 : 2-Small Centipede, 3-Red Centipede, 4-Small Centipede, 5-Small Centipede, 6-Small Centipede, 7-Salamander, 8-Salamander, 9-Leech-10, 10-Leech-10
+(White)TO_C10 : 3-BigSpider, 4-Mouse, 5-Mouse, 6-Spider-22, 7-Spider-22, 8-BigSpider
+(White)TO_C11 : 3-BigSpider, 4-BigSpider, 5-Spider-20, 6-Spider-20, 7-BigSpider, 8-Spider-20
+(White)TO_C04 : 3-Dropbug, 4-Mouse, 5-White, 6-Blue, 7-Spider-11, 8-Spider-11, 9-BigSpider, 10-BigSpider
+(White)TO_C06 : 5-Dropbug, 6-White, 7-Spider-15, 8-Mouse, 9-Mouse, 10-BigSpider, 11-BigSpider, 12-Spider-20, 13-Centipede, 14-Spider-15, 15-BigSpider
+(White)TO_C08 : 3-Small Centipede, 4-Centipede, 5-TentaclePlant, 6-TentaclePlant, 7-Spider-20, 8-Spider-20, 9-Spider-13, 10-Black, 11-Black, 12-Black, 13-Black, 14-BigSpider, 15-BigSpider, 16-BigSpider
+(White)TO_C12 : 2-Black, 3-Black, 4-Mouse, 5-Mouse, 6-BigSpider, 7-BigSpider, 8-Spider-10, 9-Spider-10, 10-BigSpider, 11-BigSpider, 12-Spider-10, 13-Spider-10
+
+//Yellow
+(Yellow)TO_A02 : 5-Blue, 4-Mouse, 6-Mouse
+(Yellow)OFFSCREEN : 0-Vulture-2, 0-Scavenger-5
+(Yellow)TO_A03 : 2-Mouse, 7-Mouse, 3-BigSpider, 4-BigSpider, 5-BigSpider, 9-Spider-9,
+(Yellow)TO_A05 : 2-Mouse, 3-BigSpider, 5-BigSpider
+(Yellow)TO_A07 : 3-Blue, 4-Blue
+(Yellow)TO_A11 : 2-BigSpider, 3-BigSpider
+(Yellow)TO_C21 : 2-BigSpider, 4-Spider-10, 5-Spider-10
+(Yellow)TO_A08 : 2-Spider-10, 3-BigSpider, 4-Spider-10, 5-Spider-10, 6-BigSpider, 7-BigSpider
+(Yellow)TO_A09 : 2-Blue, 3-BigSpider
+(Yellow)TO_C20 : 3-BigSpider, 4-Mouse, 5-Blue, 7-BigSpider, 8-Blue, 10-BigSpider, 11-BigSpider, 12-BigSpider, 13-Spider-11, 14-Mouse, 15-Spider-10, 17-Dropbug, 18-BigSpider, 19-Spider-12, 21-TentaclePlant, 24-Mouse
+(Yellow)TO_C14 : 3-Black, 4-Spider-12, 5-BigSpider, 6-BigSpider, 7-BigSpider, 8-BigSpider
+(Yellow)TO_B05 : 3-BlueLizard, 4-White, 5-Centipede, 6-Small Centipede, 7-Blue, 8-Small Centipede
+(Yellow)TO_B04 : 2-DaddyLongLegs
+(Yellow)TO_B01 : 5-White, 6-Mouse, 8-DaddyLongLegs, 9-Small Centipede, 10-Centipede, 12-Centipede, 13-Mouse, 14-Mouse, 15-Centipede, 17-Blue, 18-Small Centipede-2, 19-TubeWorm, 20-Small Centipede
+(Yellow)TO_B08 : 3-DaddyLongLegs
+(Yellow)TO_B06 : 2-Centipede, 3-Small Centipede, 5-Small Centipede, 6-Blue
+(Yellow)TO_B07 : 2-Small Centipede, 3-Small Centipede, 4-BlueLizard, 5-Blue, 6-Mouse, 7-Mouse, 8-Mouse
+(Yellow)TO_C03 : 2-Mouse, 3-Mouse, 4-BigSpider, 5-Spider-12, 6-Mouse
+(Yellow)TO_C09 : 2-BigSpider, 3-Black, 4-Spider-14, 5-Spider-10, 6-Black, 7-Mouse
+(Yellow)TO_C15 : 2-Black, 3-BigSpider, 4-BigSpider, 5-BigSpider, 6-Small Centipede, 7-Mouse
+(Yellow)TO_C17 : 2-Small Centipede, 3-Small Centipede, 4-Small Centipede, 5-Spider-10, 6-TentaclePlant, 7-Leech-10
+(Yellow)TO_C18 : 2-Small Centipede, 3-Overgrown Centipede, 4-Small Centipede, 5-Small Centipede, 6-Small Centipede, 7-Blue, 8-Salamander, 9-Leech-10, 10-Leech-10
+(Yellow)TO_C10 : 3-BigSpider, 4-Mouse, 5-Mouse, 6-Spider-17, 7-Spider-17, 8-Mouse
+(Yellow)TO_C11 : 4-BigSpider, 5-Spider-15, 6-Spider-15, 7-BigSpider, 8-Spider-15
+(Yellow)TO_C04 : 3-Dropbug, 4-Mouse, 5-Blue, 6-Blue, 7-Spider-12, 8-Spider-13, 9-BigSpider, 10-BigSpider
+(Yellow)TO_C06 : 5-Dropbug, 6-Blue, 7-Spider-15, 8-Mouse, 9-Mouse, 10-White, 11-BigSpider, 12-Spider-10, 13-Small Centipede, 14-Spider-15, 15-BigSpider
+(Yellow)TO_C08 : 3-Small Centipede, 4-Small Centipede, 5-TentaclePlant, 6-TentaclePlant, 7-Spider-14, 8-Spider-14, 9-Spider-13, 11-Black, 12-Black, 13-Black, 14-BigSpider, 15-BigSpider, 16-BigSpider
+(Yellow)TO_C12 : 2-Black, 3-Blue, 4-Mouse, 5-Mouse, 6-BigSpider, 7-BigSpider, 9-Spider-10, 10-BigSpider, 11-BigSpider, 12-Spider-10, 13-Spider-10
+
+//Red
+(X-White,Yellow)TO_A02 : 5-Cyan, 4-Mouse, 6-Mouse
+(X-White,Yellow)OFFSCREEN : 0-Vulture-4, 0-Scavenger-7, 0-KingVulture-1
+(X-White,Yellow)TO_A03 : 2-Mouse, 7-Mouse, 3-BigSpider, 4-BigSpider, 5-BigSpider, 11-SpitterSpider, 9-Spider-12, 10-Spider-12
+(X-White,Yellow)TO_A05 : 2-Mouse, 3-SpitterSpider, 4-Spider-14, 5-BigSpider
+(X-White,Yellow)TO_A07 : 3-Cyan, 4-Cyan
+(X-White,Yellow)TO_A11 : 2-SpitterSpider, 3-BigSpider
+(X-White,Yellow)TO_C21 : 2-BigSpider, 3-Centipede, 4-Overgrown Centipede, 5-Small Centipede
+(X-White,Yellow)TO_A08 : 2-Spider-16, 3-Spider-16, 4-Spider-16, 5-SpitterSpider, 6-Small Centipede, 7-Centipede
+(X-White,Yellow)TO_A09 : 2-Cyan, 3-Cyan
+(X-White,Yellow)TO_C20 : 3-SpitterSpider, 4-Mouse, 5-DropBug, 7-BigSpider, 8-SpitterSpider, 9-BlueLizard, 10-BlueLizard, 11-BigSpider, 12-BigSpider, 13-Spider-10, 14-Mouse, 15-Spider-10, 17-BigSpider, 18-SpitterSpider, 19-Spider-9, 21-TentaclePlant, 22-Overgrown Centipede, 23-Overgrown Centipede, 24-Dropbug, 25-BigSpider
+(X-White,Yellow)TO_C14 : 3-Cyan, 4-Black, 5-Black, 6-Black, 7-Black, 8-Cyan
+(X-White,Yellow)TO_B05 : 3-BlueLizard, 4-BlueLizard, 5-Centipede, 6-Centipede, 7-Cyan, 8-White
+(X-White,Yellow)TO_B01 : 5-Mouse, 6-Mouse, 7-Cyan, 8-Cyan, 9-BlueLizard, 10-Centipede, 11-BlueLizard, 12-Centipede, 13-Mouse, 14-Mouse, 15-Centipede, 16-White, 17-Cyan, 18-Small Centipede-2, 19-TubeWorm, 20-Small Centipede, 21-BlueLizard
+(X-White,Yellow)TO_B08 : 3-BroLongLegs
+(X-White,Yellow)TO_B06 : 2-Red Centipede, 3-Small Centipede, 4-Centipede, 5-Small Centipede, 6-Centipede
+(X-White,Yellow)TO_B07 : 2-BlueLizard, 3-Cyan, 4-BlueLizard, 5-BlueLizard, 6-Centipede, 7-Overgrown Centipede, 8-Centipede
+(X-White,Yellow)TO_C03 : 2-Mouse, 3-Spider-12, 4-BigSpider, 5-Spider-17, 6-Mouse, 7-BigSpider
+(X-White,Yellow)TO_C09 : 2-BigSpider, 3-Overgrown Centipede, 4-Spider-14, 5-Spider-10, 6-Black, 7-Centipede, 8-Centipede
+(X-White,Yellow)TO_C15 : 2-Centipede, 3-BigSpider, 4-BigSpider, 5-SpitterSpider, 6-Spider-18, 7-Small Centipede
+(X-White,Yellow)TO_C17 : 2-Centipede, 3-Overgrown Centipede, 4-Small Centipede, 5-Small Centipede, 6-TentaclePlant, 7-TentaclePlant
+(X-White,Yellow)TO_C18 : 2-Small Centipede, 3-Red Centipede, 4-Red Centipede, 5-Small Centipede, 6-Small Centipede, 7-Small Centipede, 8-Salamander, 9-Leech-16, 10-Leech-16
+(X-White,Yellow)TO_C10 : 3-SpitterSpider, 4-Mouse, 5-Mouse, 6-Spider-22, 7-Spider-22, 8-Black
+(X-White,Yellow)TO_C11 : 3-BlueLizard, 4-BlueLizard, 5-Spider-20, 6-Spider-20, 7-BigSpider, 8-Spider-20
+(X-White,Yellow)TO_C04 : 3-Dropbug, 4-Mouse, 5-BlueLizard, 6-BlueLizard, 7-Spider-11, 8-Spider-17, 9-SpitterSpider, 10-BigSpider
+(X-White,Yellow)TO_C06 : 5-SpitterSpider, 6-BlueLizard, 7-Spider-15, 8-Mouse, 9-Mouse, 10-BigSpider, 11-BigSpider, 12-Spider-20, 13-Overgrown Centipede, 14-Spider-15, 15-BlueLizard
+(X-White,Yellow)TO_C08 : 3-Centipede, 4-Centipede, 5-TentaclePlant, 6-TentaclePlant, 7-Spider-40, 8-BigSpider, 9-Spider-13, 10-Black, 11-Black, 12-Black, 13-Black, 14-BigSpider, 15-SpitterSpider, 16-BigSpider
+(X-White,Yellow)TO_C12 : 2-BlueLizard, 3-BlueLizard, 4-Mouse, 5-Mouse, 6-SpitterSpider, 7-BigSpider, 8-Spider-10, 9-Spider-10, 10-BigSpider, 11-BigSpider, 12-Spider-10, 13-Spider-10
+END CREATURES
+
+BAT MIGRATION BLOCKAGES
+END BAT MIGRATION BLOCKAGES

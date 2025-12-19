@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RumbleIntensity: 1
+Palette: 10
+EffectColorA: 2
+EffectColorB: 6
+PlacedObjects: Corruption><899.1757><347.3077><-27.02222~70.13333, CorruptionDarkness><975.4761><243.1017><-29.15552~59.46664, 

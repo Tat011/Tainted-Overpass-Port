@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Thunder
+CeilingDrips: 0.005314039
+RumbleIntensity: 0.8067634
+Clouds: 1
+BkgDroneVolume: 0.3000001
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: BkgOnlyLightning-1-16.44444-49.86667, ZeroGSpecks-0-0-0-0, Lightning-0.4251208-243.2889-294.4889, ElectricDeath-1-272.4444-6.48888, ExtraLoudThunder-0.7033817-273.8667-66.22221, 
+PlacedObjects: ZapCoil><908.8469><432.8302><50.66663~160.889, ZapCoil><14.43655><432.514><41.42223~143.1113, ZapCoil><204.0597><149.9052><30.75555~94.04443, ZapCoil><729.2742><145.8768><27.20001~96.88889, ZapCoil><743.3834><813.2842><12.97791~47.82222, ZapCoil><453.3611><822.6959><17.95551~40.71111, ZapCoil><594.6904><823.8029><17.24445~44.97778, CorruptionDarkness><317.2277><836.1914><-14.93335~-5.244476, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><625.0495><605.8555><0.4048309><1.027826, OMNI><AM_IND-ElectricHum01.ogg><638.3573><670.0475><0.2364734><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>BM_UW_WALL<eA>vol<eB>0.4004835<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>2<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>793.0053<tB>418.4998<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>111<tA>pos<tB>492.0275<tB>299.0776<tA>handlePos<tB>668.6448<tB>438.2447, 
+FadePalette: 10, 0.8502415, 0.8502413, 0.857971

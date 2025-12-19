@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.2371982
+RainIntensity: 0.9690824
+RumbleIntensity: 0.8531405
+WaveLength: 0.5
+SecondWaveLength: 0.1666667
+RandomItemSpearChance: 0.1381644
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: TinyDragonFly-0.14686-20-20, Flies-0.06183574-20.04443-79.06666, FireFlies-0.1623184-278.1778-20.75556, 
+PlacedObjects: DangleFruit><613.9527><363.8701><0~0~2~3, DangleFruit><588.6727><387.5916><0~0~2~3, SlimeMold><988.3904><113.1043><0~0~2~3, SlimeMold><1114.163><40.05223><0~0~2~3, CosmeticSlimeMold><968.2572><119.2094><-21.33331~60.17776, CosmeticSlimeMold><1061.918><24.3967><-7.822144~69.42223, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><382.6494><661.8826><0.2879227><0.9165218, 
+FadePalette: 10, 0.9584537, 0.9507244

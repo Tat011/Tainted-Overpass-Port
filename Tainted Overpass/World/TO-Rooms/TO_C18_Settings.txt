@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.3067634
+RumbleIntensity: 1
+WaveSpeed: 0.3248792
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0.3541064
+WaterReflectionAlpha: 0
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: TinyDragonFly-0.2782609-20-20, Fog-0.8038648-26.44446-80.4889, 
+PlacedObjects: WaterNut><2175.991><409.1643><0~0~2~3, WaterNut><2209.99><426.1915><0~0~2~3, 
+Triggers: SeeCreature<tA>event<tB>BringPlayerGuideToRoom<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>74<tA>panPos<tB>289.1381<tB>109.1737<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>110, 
+FadePalette: 10, 0.9584545, 0.9507245

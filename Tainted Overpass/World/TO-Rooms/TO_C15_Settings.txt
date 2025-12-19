@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+RumbleIntensity: 0.7990338
+RandomItemDensity: 0.3067634
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Flies-0.3091786-20-20, TinyDragonFly-0.3091787-34.97778-73.37777, Moth-0.2009666-257.5555-18.62222, Fog-0.5024158-286.7111-80.48889, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><726.9863><353.8><0.2876793><1, 
+FadePalette: 10, 0.9768118, 0.973913

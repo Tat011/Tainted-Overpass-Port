@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+RumbleIntensity: 0.8067634
+RandomItemDensity: 0.1057971
+RandomItemSpearChance: 0.2541063
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: TinyDragonFly-0.2086956-20-20, Fog-0.6028985-31.42224-84.04445, 
+PlacedObjects: LightSource><229.7533><122.9671><1~White~0~100~50~86.60254~1~0, LightSource><88.22797><129.6866><1~Environment~0~100~50~86.60254~1~0, WaterNut><628.3387><187.385><0~0~2~3, WaterNut><597.6519><188.269><0~0~2~3, 
+FadePalette: 10, 0.9198068, 0.9120772

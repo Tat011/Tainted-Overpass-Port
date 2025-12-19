@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Thunder
+Palette: 9
+EffectColorA: 2
+EffectColorB: 12
+Effects: BkgOnlyLightning-0.5178744-20-20, Lightning-0.01545898-3.688889-87.6, ElectricDeath-1-283.1556-18.62222, 
+PlacedObjects: LightSource><434.561><611.2821><0.6444437~White~0~100~50~86.60254~1~0, LightSource><110.3723><84.351><0.5903388~White~0~100~50~86.60254~1~0, ZapCoil><266.5305><91.39351><17.95557~140.9778, ZapCoil><551.7004><99.33751><6.577759~108.2667, ZapCoil><578.8758><148.0643><-9.06665~68.44444, CorruptionDarkness><583.0618><66.43275><-34.1333~11.1111, CorruptionDarkness><295.6779><8.162857><-49.77777~54.48888, DangleFruit><239.3514><529.6278><0~0~2~3, DangleFruit><263.8928><502.514><0~0~2~3, 
+AmbientSounds: OMNI><AM_ENV-WallHum.ogg><740.1033><420.4816><0.4628011><0.9026086, 
+FadePalette: 10, 0.857971

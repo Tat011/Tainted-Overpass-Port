@@ -1,0 +1,10 @@
+Template: NONE
+CeilingDrips: 0.4227046
+Clouds: 0.9743885
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Fog-0.4019324-20-20, 
+PlacedObjects: LightSource><878.1748><269.4032><1~Environment~-6.403198~65.85001~50~86.60254~1~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><700.6036><666.9415><0.09739619><1, OMNI><AM_WIN-HowlingWnd.ogg><856.4848><624.6313><0.2757363><1, OMNI><Mech Basic.wav><867.6721><547.626><0.3783284><1.125279, 
+FadePalette: 10, 0.8893229

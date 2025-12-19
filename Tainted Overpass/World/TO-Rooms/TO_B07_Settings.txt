@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Thunder
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: BkgOnlyLightning-1-20-20, Lightning-0.01545898-15.7778-81.2, ElectricDeath-1-279.6-15.77778, ExtraLoudThunder-0.7033817-265.3778-81.19999, 
+PlacedObjects: LightSource><1032.779><170.3818><1~White~0~100~50~86.60254~1~0, LightSource><85.84657><1245.05><1~White~0~100~50~86.60254~1~0, DangleFruit><731.2366><248.0182><0~0~2~3, DangleFruit><350.7951><266.286><0~0~2~3, BlueToken><270.9587><1430.215><-18.48883~59.46667~0~0~1~TrapperLizard~111, DeadTokenStalk><102.4333><1437.089><25.60001~48.08881, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><736.196><338.27><0.4560394><1.041739, OMNI><AM_IND-ElectricHum01.ogg><714.9162><565.3469><0.1135267><1, 
+FadePalette: 10, 0.9043478, 0.9043475

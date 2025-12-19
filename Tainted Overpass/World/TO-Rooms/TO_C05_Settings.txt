@@ -1,0 +1,12 @@
+Template: NONE
+CeilingDrips: 0.4072468
+RainIntensity: 1
+RumbleIntensity: 0.8763285
+Clouds: 0.8115941
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.4560384-20-20, Fog-0.7033816-25.73334-76.22222, GreenSparks-0.3091792-273.2-19.33333, TinyDragonFly-0.1468602-273.9111-77.64445, Flies-0.1391303-529.9111-21.46667, FireFlies-0.2009656-526.3556-77.64444, 
+PlacedObjects: SeedCob><230.7834><921.1064><0~0~8~10, Mushroom><773.4111><944.6232><0~0~2~3, Mushroom><724.8716><953.4514><0~0~2~3, FlyLure><479.2646><1128.586><0~0~4~9, DeadTokenStalk><563.1607><1005.735><12.79999~-69.24446, DeadTokenStalk><161.8201><903.7919><14.93335~-88.44446, DeadTokenStalk><839.7148><1064.782><-27.73334~-118.3111, 
+AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><224.3591><307.0492><0.3070048><1, 
+FadePalette: 10, 0.904348, 0.9043478

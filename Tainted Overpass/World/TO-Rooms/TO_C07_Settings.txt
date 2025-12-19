@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.2009662-20-20, Fog-0.3091787-27.15558-83.33334, Flies-0.0927532-265.3778-21.46667, FireFlies-0.2086958-280.3111-80.4889, 
+PlacedObjects: DangleFruit><272.8532><516.7914><0~0~2~3, DangleFruit><772.3026><513.7552><0~0~2~3, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><101.6398><-1.951538><0.244203><0.9582603, 
+FadePalette: 10, 0.9429951, 0.9429953

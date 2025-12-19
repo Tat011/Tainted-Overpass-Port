@@ -1,0 +1,11 @@
+CeilingDrips: 0.05920543
+Clouds: 0.8291775
+RandomItemSpearChance: 0.07733221
+Palette: 6
+EffectColorA: 18
+EffectColorB: 6
+Effects: Lightning-0-1110.705-0-0, ZeroGSpecks-0-808.3355-12.21349, BkgOnlyLightning-1-836.0823-357.2708, 
+PlacedObjects: LanternOnStick><636.0317><175.6282><-1.423157~-81.42188, DeadSeedCob><394.2974><170.2319><, CustomDecal><82.21397><180.0634><-4.977814~59.9111~47.8222~48.53333~55.64444~-2.133331~0~0~0~1~0~SquareBird~0.7705314~0~0.7705314~0~0.7705314~0~0.7705314~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><860.0972><633.15><0.2885424><1, OMNI><AM_RAIN-RollingThunder.ogg><796.7997><384.3993><0.4664055><0.8329624, OMNI><Deep Weird Wind.wav><677.0927><643.8795><0.2138698><1, 
+FadePalette: 10, 0.819671
+WetTerrain: OFF

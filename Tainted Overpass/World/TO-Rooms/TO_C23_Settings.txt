@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Flies-0.2009662-20-20, 
+PlacedObjects: CosmeticSlimeMold><628.8041><527.2169><-19.91119~68.71106, ScavTradeInstruction><259.6117><476.9882><238.2222~-45.77777, CustomDecal><467.261><397.6661><-6.400024~89.06665~69.8667~84.08893~69.86676~-4.977753~0~0~0~1~0~ScavMark Deer~0.5~0~0.5~0~0.5~0~0.5~0, LanternOnStick><471.1891><376.0436><29.8667~-79.19998, LanternOnStick><275.4475><402.6331><-12.80002~-96.97778, CustomDecal><338.4312><400.9682><-5.688782~62.75555~51.37781~65.60004~48.53339~-2.133362~0~0~0~1~0~ScavMark UpSign~0.5~0~0.5~0~0.5~0~0.5~0, ReliableSpear><312.3896><313.1772><, ReliableSpear><536.6555><315.1031><, ReliableSpear><442.4333><267.281><, PlacedPearlChain><292.3375><471.5768><0~0~9~12~5, ScavengerTreasury><319.0937><360.6331><96.71118~72.26666, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><714.1296><359.6593><0.1521739><1, 
+FadePalette: 10, 0.9661837

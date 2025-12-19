@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: BkgOnlyLightning-1-20-20, Lightning-0.01545898-22.1778-92.57777, GreenSparks-0.5024157-276.0445-22.17778, FireFlies-0.1082123-281.0222-90.44444, ExtraLoudThunder-0.301449-278.8889-153.0222, 
+PlacedObjects: LightSource><184.9363><307.9902><0.8067634~White~68.97777~115.6444~50~86.60254~0~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><149.3568><265.976><0.3589372><1, SPOT><AM_IND-ElectricHum01.ogg><728.918><563.2231><0.4347826><1><233.1624><353.712><143.8447><-39.62204><0><0.1, OMNI><AM_WIN-HowlingWnd.ogg><729.6786><474.0901><0.2065217><1, 
+FadePalette: 10, 0.966184, 0.9661838

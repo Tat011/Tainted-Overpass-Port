@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: FloodAndRain
+RumbleIntensity: 0.9072465
+RandomItemSpearChance: 0.1536228
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: FireFlies-0.1082123-20-20, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><704.5417><355.0044><0.257971><0.9860868, 
+FadePalette: 10, 0.9043478, 0.9043478

@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: Thunder
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: ZeroG-0.1545893-23.55554-128.0889, ElectricDeath-1-22.13333-53.42222, 
+PlacedObjects: CorruptionDarkness><765.7608><192.4547><5.688904~-37.95558, 
+FadePalette: 10, 0.9043478

@@ -1,0 +1,9 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Flies-0.3091786-20-20, FireFlies-0.05410617-25.73334-69.82223, 
+PlacedObjects: ReliableSpear><136.0665><93.47006><, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><47.19066><130.9788><0.2200483><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>RW_26 - Black Moonlight<eA>vol<eB>0.1067638<eA>prio<eB>0.5<eA>mxThrt<eB>0.3043478<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>2<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>705.9156<tB>344.3575<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>111<tA>pos<tB>478.1824<tB>135.913<tA>handlePos<tB>202.1558<tB>-116.422, 
+FadePalette: 10, 0.9043476

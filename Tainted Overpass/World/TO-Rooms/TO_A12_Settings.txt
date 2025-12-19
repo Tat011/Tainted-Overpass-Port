@@ -1,0 +1,10 @@
+Template: NONE
+CeilingDrips: 0.3763285
+Clouds: 0.7111113
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Lightning-0-1083.63-82.60834, SuperStructureProjector-0-1083.63-79.05106, BkgOnlyLightning-0-1075.093-71.93656, FireFlies-0.1082127-20-20, Flies-0.1082127-17.19998-79.77777, 
+PlacedObjects: LightSource><551.9676><668.4901><1~White~-5.69165~77.23334~50~86.60254~1~0, SlimeMold><88.87074><30.20232><0~0~2~3, DangleFruit><751.2156><645.8994><0~0~2~3, DangleFruit><769.8243><633.6559><0~0~2~3, 
+AmbientSounds: SPOT><SO_IND-Deep50hz.ogg><732.2711><549.3923><0.2443722><1.02784><543.8127><656.9569><-35.35534><-35.35534><0><0.1, OMNI><Weird Deep Hole.wav><933.4751><642.4166><0.1377822><1, 
+FadePalette: 10, 0.7733242

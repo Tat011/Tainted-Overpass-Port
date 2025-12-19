@@ -1,0 +1,6 @@
+Template: NONE
+CeilingDrips: 0.1753623
+Clouds: 1
+Palette: 9
+AmbientSounds: OMNI><AM_DP-NoisyFilter.ogg><743.0944><509.167><0.9328494><1.069564, 
+FadePalette: 10, 0.8347825

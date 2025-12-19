@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+Palette: 9
+EffectColorA: 2
+EffectColorB: 12
+Effects: Lightning-0.01545914-20-20, CorruptionSpores-0.8347825-275.3333-22.17778, ZeroG-0.602899-272.4889-90.44445, 
+PlacedObjects: SlimeMold><772.4899><82.3222><0~0~2~3, CosmeticSlimeMold><759.333><80.16422><-16.35553~82.93332, SlimeMold><761.8755><92.2037><0~0~2~3, Corruption><495.323><62.71693><-2.133362~81.51111, Corruption><95.53705><652.6835><9.955536~102.1333, Corruption><849.0568><669.7908><25.60004~107.8222, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><749.2556><342.2461><0.6004825><1.055653, OMNI><AM_IND-ElectricHum03.ogg><760.7607><539.8259><0.3062804><1, 
+FadePalette: 10, 0.9149761

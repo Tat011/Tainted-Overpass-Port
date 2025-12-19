@@ -1,0 +1,11 @@
+Template: NONE
+CeilingDrips: 0.2294683
+Clouds: 1
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: GreenSparks-0.7033811-318.6667-33.51113, Lightning-0.2782609-0-0, BkgOnlyLightning-1-61.95557-86.13334, Fog-0.4096615-316.5333-98.22222, ExtraLoudThunder-0.602899-277.4222-171.4667, 
+PlacedObjects: ZapCoil><745.8278><234.9163><72~495.8223, ZapCoil><990.2701><354.3677><54.04431~160.9779, ZapCoil><1764.072><565.8837><34.31116~158.0444, ZapCoil><2024.78><571.4097><28.62219~158.0444, ZapCoil><1767.257><-33.93914><24.35559~175.1111, ZapCoil><2030.804><-34.69238><25.77772~182.9333, ZapCoil><2291.988><571.6689><22.22223~170.1334, ZapCoil><2281.58><-30.6986><28.62219~173.6889, ZapCoil><2549.851><573.2101><20.08881~161.6, ZapCoil><2548.93><-23.74806><3.733398~99.73336, ZapCoil><2530.732><-25.8383><5.155518~128.8889, CorruptionDarkness><1038.318><132.0019><-18.48901~59.46671, CorruptionDarkness><1013.352><263.1744><-29.86658~35.28888, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><727.8039><587.7438><0.5582136><1.055651, OMNI><AM_WIN-HowlingWnd.ogg><701.0403><669.2175><0.3004834><1.027825, 
+Triggers: Spot<tA>event<tB>BringPlayerGuideToRoom<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1114.393<tB>423.5074<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>111<tA>pos<tB>1938.193<tB>355.9519<tA>handlePos<tB>91.93347<tB>-196.7776, 
+FadePalette: 10, 0.8966184, 0.8966184, 0.8966184

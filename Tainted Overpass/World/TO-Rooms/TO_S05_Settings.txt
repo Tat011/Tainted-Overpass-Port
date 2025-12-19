@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 0.7989356
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Fog-0.5024154-32.0889-86.84445, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><654.496><643.998><0.2458337><1, 
+FadePalette: 10, 0.827457

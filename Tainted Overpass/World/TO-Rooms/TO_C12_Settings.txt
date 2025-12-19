@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Fog-0.3014495-20-20, FireFlies-0.2009662-7.955566-66.97778, Flies-0.1004829-0-0-0, 
+PlacedObjects: SeedCob><1782.769><116.6953><0~0~10~10, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><701.7563><356.3863><0.257971><0.9721735, 
+FadePalette: 10, 0.9507242, 0.9507249, 0.9507245, 0.9507251

@@ -1,0 +1,12 @@
+{
+   "id": "TaintedOverpass",
+   "name": "Tainted Overpass",
+   "version": "1.1",
+   "target_game_version": "v1.9.15b",
+   "description": "A mostly 1 to 1 port of Tainted Overpass by Mixauliany, without the custom lizard because it's a lizard customizer creature.<LINE>'Tainted Overpass is a dark and decaying region that connects Shaded Citadel, Chimney Canopy and 5P. Featuring a new lizard.'",
+   "authors": "Mixauliany: original author<LINE>Tat011: port",
+   "requirements": ["regionkit"],
+   "requirements_names": ["RegionKit"],
+   "tags": ["Regions"],
+   "checksum_override_version": false
+}

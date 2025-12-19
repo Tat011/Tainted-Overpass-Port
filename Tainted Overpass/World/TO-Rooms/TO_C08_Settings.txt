@@ -1,0 +1,7 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.2086956-20-20, FireFlies-0.1545894-27.15555-74.08889, TinyDragonFly-0.1082123-267.5111-22.17777, Fog-0.4019324-274.6222-77.64445, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><710.0619><357.7291><0.2444445><1, 
+FadePalette: 10, 0.9429955, 0.9429953, 0.9429948, 0.9429951

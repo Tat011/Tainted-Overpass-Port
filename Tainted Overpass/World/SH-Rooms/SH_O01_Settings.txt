@@ -1,0 +1,5 @@
+Clouds: 0.7033814
+EffectColorA: 14
+EffectColorB: 6
+Effects: LightBurn-0.2086955-20-20, Fog-0.3478262-13.64444-98.26666, Flies-0.5024155-273.2-20.75555, 
+FadePalette: 0, 0.1932368

@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.3400967-20-20, Fog-0.4019323-33.55557-84.04444, 
+PlacedObjects: LightSource><122.6463><80.96868><1~Environment~0~100~50~86.60254~1~0, LightSource><897.1459><622.4688><1~Environment~0~100~50~86.60254~1~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><709.1848><519.7978><0.2101454><0.9721747, OMNI><AM_WIN-HowlingWnd.ogg><794.5155><600.7319><0.3804348><1, 
+FadePalette: 10, 0.904348

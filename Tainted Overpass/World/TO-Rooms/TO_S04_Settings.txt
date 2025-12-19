@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.1545894-20-20, ExtraLoudThunder-0.05410634-21.46664-77.64445, Flies-0.1004828-273.2-19.33333, 
+PlacedObjects: FlareBomb><441.8441><470.7845><0~0~2~3, 
+AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><735.057><399.2807><0.1688405><1, 
+FadePalette: 10, 0.904348

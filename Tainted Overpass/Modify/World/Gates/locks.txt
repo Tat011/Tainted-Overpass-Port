@@ -1,0 +1,5 @@
+[MERGE]
+GATE_CC_TO : 4 : 2
+GATE_TO_SS : 5 : 1
+GATE_TO_SH : 3 : 3
+[ENDMERGE]

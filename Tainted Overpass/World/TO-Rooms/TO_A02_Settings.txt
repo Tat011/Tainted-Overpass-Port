@@ -1,0 +1,14 @@
+Template: NONE
+CeilingDrips: 0.2989356
+RumbleIntensity: 0.9381644
+Clouds: 0.8351905
+Grime: 0.5077332
+WaterReflectionAlpha: 0.1648099
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Flies-0.06956498-20-20, Fog-0.6028983-36.39999-73.37778, 
+PlacedObjects: LightSource><187.3276><200.0027><1~Environment~0~100~50~86.60254~1~0, LightSource><993.1943><67.17982><1~Environment~0~100~50~86.60254~1~0, LightFixture><962.6333><550.1595><RedLight~17.32051~-10~100, LightSource><1878.975><592.5116><1~Environment~0~100~50~86.60254~1~0, SSLightRod><540.5621><298.5464><17.32051~-10~0.1391993~0~79.99998~0.2576095, SSLightRod><764.6655><149.1503><17.32051~-10~0.4794617~315~44.7385~0.0978712, 
+AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><708.5296><679.7812><0.3015966><0.9443208, OMNI><AM_IND-SuperStructure.ogg><707.0383><600.2471><0.4028652><1.250556, OMNI><SO_IND-MechHum03.ogg><871.7089><607.8558><0.3087291><0.6380841, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>BM_CC_CANOPY<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>2<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>670.902<tB>396.9803<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB>111<tA>pos<tB>220.1868<tB>252.8026<tA>handlePos<tB>198.6002<tB>-154.1109, 
+FadePalette: 10, 0.8274568, 0.827457, 0.8274568

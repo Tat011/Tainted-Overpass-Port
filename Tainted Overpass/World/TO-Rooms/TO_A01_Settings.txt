@@ -1,0 +1,13 @@
+Template: NONE
+CeilingDrips: 0.06693832
+Clouds: 0.8040649
+Grime: 0.5
+WaterReflectionAlpha: 0.2189431
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Flies-0.2628018-20-20, 
+PlacedObjects: LightSource><662.6756><373.0141><0.7138699~White~0~100~-112.9239~105.1005~1~0, LightSource><798.3415><150.4371><0.7138696~White~0~100~50~86.60254~1~0, SlimeMold><208.7608><46.25417><0~0~2~3, SlimeMold><156.6277><46.46487><0~0~2~3, SlimeMold><91.47571><48.67192><0~0~2~3, CosmeticSlimeMold><123.6658><47.24773><-29.88129~41.66042, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><612.2123><667.3267><0.182937><0.8051228, SPOT><AM_WIN-HowlingWnd.ogg><811.4189><613.043><0.3026727><1><357.2742><451.4784><-35.35534><-35.35534><0.2010644><0.3242639, 
+Triggers: RegionBump<tA>event<tB>ShowProjectedImageEvent<eA>afterEncounter<eB>1<eA>fromCycle<eB>0<eA>onlyWhenShowingDirection<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>148<tA>panPos<tB>790.6857<tB>330.9716<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>111, 
+FadePalette: 10, 0.8815558

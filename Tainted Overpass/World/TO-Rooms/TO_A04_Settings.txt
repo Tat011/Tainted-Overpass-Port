@@ -1,0 +1,11 @@
+Template: NONE
+CeilingDrips: 0.1289859
+RumbleIntensity: 0.9536232
+Clouds: 1
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: GreenSparks-0.1391303-280.3111-19.33334, BkgOnlyLightning-0.8270531-27.86667-94.71112, Lightning-0.00772924-20-20, Fog-0.5024157-276.7555-91.15555, ExtraLoudThunder-0.3091789-266.8-160.1333, 
+PlacedObjects: DangleFruit><456.7546><272.5978><0~0~5~6, DangleFruit><496.3547><243.7085><0~0~4~4, LightSource><144.8676><81.5666><1~Environment~0~100~50~86.60254~1~0, SSLightRod><651.6242><401.8486><17.32051~-10~0.09279937~0~121.141~0.3376009, FlyLure><164.0016><613.1846><0~0~4~9, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><681.892><665.7354><0.4021739><1, OMNI><AM_IND-ElectricHum02.ogg><861.0523><642.018><0.1977572><1, OMNI><AM_WIN-HowlingWnd.ogg><1078.709><645.1407><0.2934783><1, 
+FadePalette: 10, 0.9356955

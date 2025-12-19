@@ -1,0 +1,10 @@
+Template: NONE
+Clouds: 0.8994678
+Grime: 0.4845339
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: Fog-0.6570048-20-20, 
+PlacedObjects: LightSource><470.509><345.5309><1~White~-56.20526~88.61664~50~86.60254~1~0, SSLightRod><471.544><600.5731><17.32051~-10~0~0~121.141~0.5, LanternOnStick><757.4364><161.4685><-39.13025~-56.52083, DeadTokenStalk><354.2847><518.839><13.51111~-41.51105, DeadTokenStalk><560.2236><533.5214><-10.66669~-54.31113, DeadTokenStalk><412.0658><543.5629><5.688904~-68.53334, DeadTokenStalk><511.5211><587.2109><-17.77783~-105.5111, DeadTokenStalk><235.8157><173.936><14.93329~-72.8, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><850.0341><623.7079><0.3430136><0.91648, OMNI><AM_WIN-HowlingWnd.ogg><853.3253><541.7622><0.2057077><1.083519, OMNI><Basic Mech.ogg><854.9846><459.5017><0.2084125><1.194877, 
+FadePalette: 10, 0.8661232

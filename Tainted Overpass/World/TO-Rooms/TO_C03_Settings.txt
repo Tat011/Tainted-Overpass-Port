@@ -1,0 +1,8 @@
+Template: NONE
+RumbleIntensity: 0.9072468
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.8038648-20-20, FireFlies-0.1082128-39.24445-84.04445, 
+PlacedObjects: DangleFruit><475.1827><554.6877><0~0~2~3, DangleFruit><785.7187><574.3455><0~0~2~3, DangleFruit><173.3143><560.656><0~0~2~3, 
+FadePalette: 10, 0.904348

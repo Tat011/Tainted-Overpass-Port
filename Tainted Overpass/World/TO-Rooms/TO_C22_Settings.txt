@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 0.8347825
+Grime: 0.6314011
+BkgDroneVolume: 0.3507246
+BkgDroneNoThreatVolume: 0.4512077
+RandomItemDensity: 0
+RandomItemSpearChance: 0
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Flies-0.2550724-20-20, BkgOnlyLightning-0.5642513-44.22223-101.8222, 
+PlacedObjects: FlareBomb><687.8916><416.9444><0~0~3~5, LightSource><482.5088><538.7755><1~EffectColor2~0~100~50~86.60254~1~0, 
+AmbientSounds: OMNI><AM_ENV-NatWind.ogg><605.9379><551.8755><0.2154581><1.083479, OMNI><Deep Weird Wind.wav><603.6951><626.1615><0.220049><1.50087, 
+FadePalette: 10, 0.7574881

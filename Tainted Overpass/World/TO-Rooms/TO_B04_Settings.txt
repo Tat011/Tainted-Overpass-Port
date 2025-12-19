@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: Thunder
+Palette: 9
+EffectColorA: 2
+EffectColorB: 12
+Effects: Lightning-0.01545881-16.44446-44.88889, ElectricDeath-1-271.7333-17.15556, ZeroG-0.3555551-286.6667-77.6, 
+PlacedObjects: ZapCoil><236.679><323.8443><3.022217~106.8444, ZapCoil><455.5216><169.7894><-4.088806~80.53326, CorruptionDarkness><466.8237><421.9648><-19.91113~30.3111, CorruptionDarkness><261.0338><211.0121><-41.24451~16.80002, CorruptionDarkness><717.9498><298.5583><-25.59998~-65.68887, LightSource><106.7059><89.75684><0.752657~White~-31.28888~40.26668~50~86.60254~0~0, LightSource><137.6333><594.9801><0.5516908~White~-36.26666~40.97772~50~86.60254~0~0, CorruptionDarkness><700.2949><429.5475><-26.3111~45.95551, 
+FadePalette: 10, 0.9275364

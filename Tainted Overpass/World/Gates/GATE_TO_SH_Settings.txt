@@ -1,0 +1,7 @@
+Template: NONE
+RumbleIntensity: 1
+Palette: 10
+EffectColorA: 14
+EffectColorB: 6
+PlacedObjects: ExitSymbolHidden><898.2332><187.0381><, ExitSymbolHidden><918.5754><187.8891><, 
+FadePalette: 0, 0.1545894

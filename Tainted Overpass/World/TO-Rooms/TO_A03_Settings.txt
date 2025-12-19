@@ -1,0 +1,9 @@
+Template: NONE
+Clouds: 1
+Palette: 9
+EffectColorA: 2
+EffectColorB: 6
+Effects: BkgOnlyLightning-0.4714976-20-20, Fog-0.5024154-33.55557-83.33334, 
+PlacedObjects: SSLightRod><580.7033><255.8567><17.32051~-10~0~90~40~0.2216029, FirecrackerPlant><649.2087><69.33165><0~0~3~4, FirecrackerPlant><620.2443><78.12141><0~0~2~3, LanternOnStick><340.3136><1446.909><-23.47815~-45.13751, ColorLightrod><856.4404><1435.081><17.32051~-10~0.1469302~0~40~0.06693699~1~0.317063~0.3170617, DangleFruit><196.0902><1280.447><0~0~2~3, DangleFruit><240.9716><1261.984><0~0~2~3, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><584.1043><364.7115><0.4454366><1.167039, OMNI><AM_WIN-HowlingWnd.ogg><550.2721><516.5106><0.2823938><1.097439, OMNI><AM_DP-Distant.ogg><614.3131><594.3302><0.2475095><1, OMNI><AM_IND-Shock02.ogg><706.1565><484.8149><0.159737><1, 
+FadePalette: 10, 0.8661236, 0.866123

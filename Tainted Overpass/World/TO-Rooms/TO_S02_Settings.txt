@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 9
+EffectColorA: 2
+EffectColorB: 12
+Effects: ZeroG-0.6028985-20-20, ZeroGSpecks-0.2086956-30.71112-71.24445, 
+PlacedObjects: SSLightRod><682.4918><230.1596><17.32051~-10~0.162319~0~162.2411~0.5, ZapCoil><660.929><149.0628><27.20001~40, ZapCoil><674.9022><408.7779><17.24445~41.42221, CorruptionDarkness><542.5761><311.9266><-21.33337~19.64447, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><549.8618><617.2644><0.5541064><1, 
+FadePalette: 10, 0.9507245

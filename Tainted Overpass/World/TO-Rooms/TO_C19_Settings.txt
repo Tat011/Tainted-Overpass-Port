@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.3222225
+RumbleIntensity: 1
+WaveSpeed: 0.3248792
+WaveLength: 0.2449275
+SecondWaveLength: 0.1666667
+Palette: 9
+EffectColorA: 14
+EffectColorB: 6
+Effects: Fog-0.5024154-20-20, 
+PlacedObjects: WaterNut><251.8153><206.0925><0~0~2~3, WaterNut><693.1819><204.5542><0~0~2~3, 
+FadePalette: 10, 0.9275362
